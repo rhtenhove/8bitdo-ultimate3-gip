@@ -1,0 +1,8 @@
+backkeys/target/
+backkeys/dist/
+**/bin/
+**/obj/
+*.log
+padprobe/re/pylib/
+padprobe/re/nuget/
+__pycache__/

@@ -1,0 +1,26 @@
+[package]
+name = "bitdo_backkeys"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+windows-core = "0.101"
+windows = { version = "0.101", features = [
+  "Gaming_Input",
+  "Gaming_Input_Custom",
+  "Win32_Foundation",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_System_SystemServices",
+  "Win32_System_WinRT",
+  "Win32_UI_Input_KeyboardAndMouse",
+] }
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = "s"
